@@ -2,7 +2,7 @@
 
 An interactive Excel dashboard created to analyze sales and order performance using transactional sales data.
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshot/dashboard.png)
 
 ## Objective
 To analyze order volume, revenue, product performance and daily sales trends through an interactive dashboard.
