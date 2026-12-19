@@ -40,7 +40,7 @@ The `Orders` sheet contains 794 orders with these columns: Order ID, Product ID,
 ```
 Order-Fulilment-Analysis-Project/
 ├── Order_Fulfillment_Dashboard.xlsx
-├── screenshots/
+├── screenshot/
 │   └── dashboard.png
 └── README.md
 ```
